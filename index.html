@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVEX — Global Digital Ecosystem</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #071426;
+      color: white;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 7%;
+      border-bottom: 1px solid #193451;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #2994ff;
+      letter-spacing: 3px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 20px 80px;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 8vw, 65px);
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: #2994ff;
+    }
+
+    .hero p {
+      color: #a9bdd3;
+      font-size: 18px;
+      line-height: 1.7;
+      max-width: 600px;
+      margin: 0 auto 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #1769d2;
+      color: white;
+      text-decoration: none;
+      padding: 15px 30px;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    .services {
+      padding: 40px 7% 80px;
+      text-align: center;
+    }
+
+    .services h2 {
+      font-size: 30px;
+      margin-bottom: 30px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #10243c;
+      border: 1px solid #24476c;
+      border-radius: 14px;
+      padding: 30px 20px;
+    }
+
+    .card h3 {
+      color: #2994ff;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #a9bdd3;
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #8299b2;
+      border-top: 1px solid #193451;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">NOVEX</div>
+    <div>GLOBAL</div>
+  </header>
+
+  <section class="hero">
+    <h1>Your World. <span>Connected.</span></h1>
+
+    <p>
+      NOVEX — цифровая экосистема,
+      объединяющая технологии, людей
+      и возможности по всему миру.
+    </p>
+
+    <a href="#services" class="btn">
+      Исследовать NOVEX
+    </a>
+  </section>
+
+  <section class="services" id="services">
+    <h2>Наши направления</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>NOVEX Logistics</h3>
+        <p>Международная логистика
+        и организация доставки.</p>
+      </div>
+
+      <div class="card">
+        <h3>NOVEX Market</h3>
+        <p>Возможности международной
+        торговли.</p>
+      </div>
+
+      <div class="card">
+        <h3>NOVEX Technology</h3>
+        <p>Цифровые решения
+        для будущего.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2026 NOVEX. All rights reserved.
+  </footer>
+
+</body>
+</html>
